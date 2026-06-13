@@ -1,0 +1,19 @@
+[package]
+name = "wp-installer-tui"
+version = "1.2.0"
+edition = "2021"
+description = "Ratatui-based WordPress installer for cPanel servers"
+
+[dependencies]
+ratatui = "0.26"
+crossterm = "0.27"
+rand = "0.8"
+unicode-bidi = "0.3"
+ar-reshaper = "1"
+tar = "0.4"
+flate2 = "1"
+zstd = "0.13"
+
+[profile.release]
+strip = true
+lto = true
